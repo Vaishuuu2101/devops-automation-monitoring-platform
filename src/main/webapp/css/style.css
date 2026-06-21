@@ -1,0 +1,643 @@
+/* ===========================
+   FULL PROJECT COLOR THEME
+   =========================== */
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:
+    linear-gradient(135deg,#0f0c29,#302b63,#24243e);
+
+    min-height:100vh;
+
+    color:white;
+
+    overflow-x:hidden;
+
+}
+
+
+
+/* MAIN WRAPPER */
+
+.dashboard-wrapper{
+
+    max-width:1400px;
+
+    margin:auto;
+
+}
+
+
+
+/* NAVBAR / LOGO */
+
+.logo{
+
+    font-size:38px;
+
+    font-weight:800;
+
+    background:linear-gradient(to right,#f8fafc,#c084fc);
+
+    -webkit-background-clip:text;
+
+    -webkit-text-fill-color:transparent;
+
+}
+
+
+
+/* LOGIN PAGE CARD */
+
+.login-card{
+
+    background:rgba(255,255,255,0.06);
+
+    border:1px solid rgba(255,255,255,0.08);
+
+    backdrop-filter:blur(20px);
+
+    border-radius:30px;
+
+    box-shadow:0 20px 60px rgba(0,0,0,0.5);
+
+}
+
+
+
+/* LOGIN BUTTON */
+
+.login-btn{
+
+    background:linear-gradient(135deg,#a855f7,#7e22ce);
+
+    border:none;
+
+    border-radius:14px;
+
+    font-size:22px;
+
+    font-weight:600;
+
+    color:white;
+
+    padding:14px;
+
+    transition:0.4s;
+
+}
+
+
+
+.login-btn:hover{
+
+    transform:translateY(-4px);
+
+    background:linear-gradient(135deg,#c084fc,#9333ea);
+
+}
+
+
+
+/* HERO SECTION */
+
+.hero-section{
+
+    padding:55px;
+
+    border-radius:28px;
+
+    background:rgba(255,255,255,0.06);
+
+    border:1px solid rgba(255,255,255,0.08);
+
+    backdrop-filter:blur(20px);
+
+    box-shadow:0 20px 60px rgba(0,0,0,0.4);
+
+    text-align:center;
+
+    margin-bottom:45px;
+
+}
+
+
+
+/* LOGIN SUCCESSFUL */
+
+.success-text{
+
+    color:#f472b6;
+
+    font-size:30px;
+
+    font-weight:700;
+
+    margin-bottom:20px;
+
+}
+
+
+
+/* WELCOME TITLE */
+
+.hero-title{
+
+    font-size:70px;
+
+    font-weight:800;
+
+    line-height:1.1;
+
+    margin-bottom:25px;
+
+    background:linear-gradient(to right,#ffffff,#f9a8d4,#c084fc);
+
+    -webkit-background-clip:text;
+
+    -webkit-text-fill-color:transparent;
+
+}
+
+
+
+/* SUBTITLE */
+
+.hero-subtitle{
+
+    font-size:21px;
+
+    color:#e2e8f0;
+
+    line-height:1.8;
+
+}
+
+
+
+/* MODULE ROW */
+
+.modules-row{
+
+    margin-top:20px;
+
+}
+
+
+
+/* MODULE CARDS */
+
+.dashboard-card{
+
+    background:linear-gradient(135deg,#4c1d95,#6d28d9);
+
+    border-radius:25px;
+
+    padding:30px 25px;
+
+    height:220px;
+
+    transition:0.5s;
+
+    border:1px solid rgba(255,255,255,0.08);
+
+    box-shadow:0 15px 40px rgba(0,0,0,0.35);
+
+    position:relative;
+
+    overflow:hidden;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+}
+
+
+
+/* CARD HOVER */
+
+.dashboard-card:hover{
+
+    transform:translateY(-10px) scale(1.02);
+
+    background:linear-gradient(135deg,#7e22ce,#a855f7);
+
+}
+
+
+
+/* CARD CIRCLE EFFECT */
+
+.dashboard-card::before{
+
+    content:'';
+
+    position:absolute;
+
+    width:150px;
+
+    height:150px;
+
+    background:rgba(255,255,255,0.08);
+
+    border-radius:50%;
+
+    top:-50px;
+
+    right:-50px;
+
+}
+
+
+
+/* CARD HEADING */
+
+.dashboard-card h2{
+
+    font-size:36px;
+
+    font-weight:700;
+
+    margin-bottom:18px;
+
+    color:white;
+
+}
+
+
+
+/* CARD TEXT */
+
+.dashboard-card p{
+
+    font-size:18px;
+
+    line-height:1.7;
+
+    color:#f1f5f9;
+
+}
+
+
+
+/* LOGOUT BUTTON */
+
+.logout-btn{
+
+    border:none;
+
+    background:linear-gradient(135deg,#ec4899,#be185d);
+
+    color:white;
+
+    padding:10px 24px;
+
+    border-radius:12px;
+
+    font-weight:600;
+
+    font-size:16px;
+
+    transition:0.4s;
+
+    box-shadow:0 10px 25px rgba(236,72,153,0.4);
+
+}
+
+
+
+.logout-btn:hover{
+
+    transform:translateY(-4px);
+
+    background:linear-gradient(135deg,#f472b6,#db2777);
+
+}
+
+
+
+/* SELECT DROPDOWN */
+
+select{
+
+    background:rgba(255,255,255,0.08) !important;
+
+    color:white !important;
+
+    border:none !important;
+
+}
+
+
+
+select option{
+
+    background:#2d2b55;
+
+    color:white;
+
+}
+
+
+
+/* TEXTAREA */
+
+textarea{
+
+    color:white !important;
+
+}
+
+
+
+/* INPUT PLACEHOLDER */
+
+textarea::placeholder,
+input::placeholder{
+
+    color:#d1d5db;
+
+}
+
+
+
+/* ===========================
+   ANALYTICS SECTION
+   =========================== */
+
+.analytics-container{
+
+    display:flex;
+
+    gap:20px;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+}
+
+
+
+.analytics-card{
+
+    background:rgba(255,255,255,0.08);
+
+    padding:25px;
+
+    border-radius:20px;
+
+    width:220px;
+
+    text-align:center;
+
+    backdrop-filter:blur(10px);
+
+    box-shadow:0 0 20px rgba(0,0,0,0.3);
+
+    transition:0.3s;
+
+}
+
+
+
+.analytics-card:hover{
+
+    transform:translateY(-5px);
+
+}
+
+
+
+.analytics-card h2{
+
+    font-size:40px;
+
+    color:#00ff99;
+
+    font-weight:700;
+
+}
+
+
+
+.analytics-card p{
+
+    font-size:18px;
+
+    color:white;
+
+    margin-top:10px;
+
+}
+
+
+
+/* ===========================
+   RECENT ACTIVITY
+   =========================== */
+
+.activity-item{
+
+    background:rgba(255,255,255,0.08);
+
+    padding:18px;
+
+    margin-bottom:15px;
+
+    border-radius:12px;
+
+    color:white;
+
+    font-size:17px;
+
+    transition:0.3s;
+
+}
+
+
+
+.activity-item:hover{
+
+    transform:translateX(5px);
+
+    background:rgba(255,255,255,0.12);
+
+}
+
+
+
+/* ===========================
+   LIVE PIPELINE STATUS
+   =========================== */
+
+.pipeline-status{
+
+    padding:18px;
+
+    border-radius:14px;
+
+    margin-bottom:15px;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    transition:0.3s;
+
+}
+
+
+
+.pipeline-status:hover{
+
+    transform:scale(1.02);
+
+}
+
+
+
+.success-status{
+
+    background:rgba(34,197,94,0.18);
+
+    border-left:6px solid #22c55e;
+
+    color:#86efac;
+
+}
+
+
+
+.warning-status{
+
+    background:rgba(250,204,21,0.18);
+
+    border-left:6px solid #facc15;
+
+    color:#fde68a;
+
+}
+
+
+
+.deploy-status{
+
+    background:rgba(59,130,246,0.18);
+
+    border-left:6px solid #3b82f6;
+
+    color:#93c5fd;
+
+}
+
+
+
+/* ===========================
+   BUILD ANALYTICS GRAPH
+   =========================== */
+
+.progress{
+
+    height:18px;
+
+    border-radius:12px;
+
+    overflow:hidden;
+
+    background:rgba(255,255,255,0.06);
+
+    margin-bottom:14px;
+
+    box-shadow:none;
+
+}
+
+
+
+.progress-bar{
+
+    font-size:11px;
+
+    font-weight:600;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    transition:1s;
+
+}
+
+
+
+/* SUCCESS GRAPH */
+
+.bg-success{
+
+    background:linear-gradient(135deg,#22c55e,#16a34a) !important;
+
+}
+
+
+
+/* FAILED GRAPH */
+
+.bg-danger{
+
+    background:linear-gradient(135deg,#ef4444,#dc2626) !important;
+
+}
+
+
+
+/* WARNING GRAPH */
+
+.bg-warning{
+
+    background:linear-gradient(135deg,#facc15,#eab308) !important;
+
+    color:black !important;
+
+}
+
+
+
+/* GRAPH CARD */
+
+.graph-card{
+
+    background:rgba(255,255,255,0.08);
+
+    padding:25px;
+
+    border-radius:20px;
+
+    backdrop-filter:blur(10px);
+
+    box-shadow:0 10px 30px rgba(0,0,0,0.25);
+
+    margin-top:35px;
+
+}
+
+
+
+.graph-card h3{
+
+    font-size:28px;
+
+    font-weight:700;
+
+    margin-bottom:20px;
+
+    color:white;
+
+}
